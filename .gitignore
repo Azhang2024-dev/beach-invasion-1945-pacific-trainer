@@ -1,0 +1,9 @@
+# RE-UE4SS upstream binaries & archive (download separately into vendor/ue4ss_template/)
+vendor/
+
+# Local runtime IPC state/command files
+runtime/
+
+# Logs & temporary captures
+*.log
+docs/runtime_probe*.txt
